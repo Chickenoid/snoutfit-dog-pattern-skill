@@ -1,5 +1,7 @@
 # Snoutfit Dog Pattern — Claude Skill
 
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/chickenoid-snoutfit-dog-pattern/badge)](https://www.skillsdirectory.com/skills/chickenoid-snoutfit-dog-pattern)
+
 **Custom-fit dog clothes sewing patterns, drafted by Claude from three measurements.**
 
 Tell Claude your dog's chest, neck and back length, pick a style, and get a pattern drafted to
