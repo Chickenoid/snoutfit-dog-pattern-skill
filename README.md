@@ -31,19 +31,21 @@ Powered by the Snoutfit pattern engine → **https://snoutfit-patterns.onrender.
 3. Make sure code execution is turned on (same settings page).
 4. Ask Claude for a dog clothes pattern.
 
-### Claude Code
+### Claude Code — one-line install
+
+macOS / Linux:
 
 ```bash
-git clone https://github.com/Chickenoid/snoutfit-dog-pattern-skill.git
-cp -r snoutfit-dog-pattern-skill/snoutfit-dog-pattern ~/.claude/skills/
+D=~/.claude/skills/snoutfit-dog-pattern; U=https://raw.githubusercontent.com/Chickenoid/snoutfit-dog-pattern-skill/main/snoutfit-dog-pattern; mkdir -p $D/scripts && curl -fsSL $U/SKILL.md -o $D/SKILL.md && curl -fsSL $U/scripts/preview.py -o $D/scripts/preview.py
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/Chickenoid/snoutfit-dog-pattern-skill.git
-Copy-Item -Recurse snoutfit-dog-pattern-skill\snoutfit-dog-pattern $HOME\.claude\skills\
+$d="$HOME\.claude\skills\snoutfit-dog-pattern"; $u="https://raw.githubusercontent.com/Chickenoid/snoutfit-dog-pattern-skill/main/snoutfit-dog-pattern"; New-Item -ItemType Directory -Force "$d\scripts" | Out-Null; iwr "$u/SKILL.md" -OutFile "$d\SKILL.md"; iwr "$u/scripts/preview.py" -OutFile "$d\scripts\preview.py"
 ```
+
+Then restart Claude Code and ask for a dog clothes pattern.
 
 ### Without Claude
 
