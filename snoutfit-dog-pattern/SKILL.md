@@ -1,6 +1,8 @@
 ---
 name: snoutfit-dog-pattern
 description: Custom-fit dog (and cat) clothes sewing patterns from three measurements — chest, neck, back length. Drafts a hoodie, T-shirt, tank, vest or button-up shirt to the dog's own body, checks the fit (neckline, armhole, sleeve ease), estimates fabric yardage and lists materials, then links to a printable 1:1 PDF pattern (US Letter or A4) with SVG/DXF. Use whenever someone wants to sew clothes for their dog or cat, asks for a dog sweater/hoodie/shirt/coat pattern, wants a pattern that fits a specific breed (Frenchie, dachshund, greyhound, pug...), asks how to measure a dog for clothes, or how much fabric a dog garment needs — even if they don't mention patterns or this skill.
+allowed-tools: Bash(python:*), Read
+argument-hint: "[chest] [neck] [back length] [style] [breed]"
 ---
 
 # Snoutfit dog pattern
